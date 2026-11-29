@@ -87,7 +87,7 @@ if (signInButton) {
 }
 
 if (signUpButton) {
-  signInButton.addEventListener("click", (e) => {
+  signUpButton.addEventListener("click", (e) => {
     e.preventDefault();
     let emailValue = emailInput.value;
     let check = /^[a-zA-Z0-9._%+-]+@gmail\.com$/;
