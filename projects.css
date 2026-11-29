@@ -1,0 +1,548 @@
+@import url("https://googleapis.com");
+* {
+  box-sizing: border-box;
+  margin: 0;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  color: gainsboro;
+  cursor: default;
+  font-weight: 400;
+}
+body {
+  background-color: black;
+  background-image: radial-gradient(
+    rgba(128, 128, 128, 0.14) 1px,
+    transparent 1px
+  );
+  background-size: 20px 20px;
+  min-height: 100vh;
+}
+.title {
+  font-family: "Times New Roman", Georgia, serif;
+  font-size: 50px;
+  text-align: left;
+  cursor: pointer;
+  padding: 10px 10px 10px 30px;
+  display: inline-block;
+  width: fit-content;
+  font-style: italic;
+  margin-bottom: 45px;
+  color: whitesmoke;
+  transition: 0.3s;
+}
+.title:hover {
+  text-shadow: 0 0 20px silver;
+  transform: scale(1.02);
+}
+.button {
+  padding: 10px;
+  margin-right: 0;
+  float: right;
+  width: 60%;
+  background-color: transparent;
+  text-align: right;
+  opacity: 0;
+  transform: translateY(-120px);
+  transition:
+    transform 0.6s ease,
+    opacity 0.5s ease,
+    background-color 0.3s ease;
+}
+.home,
+.projects,
+.Game,
+.shop {
+  height: 50px;
+  width: 20%;
+  border-radius: 30px;
+  border: 1px solid dimgray;
+  background-color: transparent;
+  font-size: 15px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+.shop {
+  margin-right: 0;
+  text-decoration: none;
+}
+.home:hover,
+.projects:hover,
+.Game:hover,
+.shop:hover {
+  background-image: radial-gradient(gray 1px, transparent 1px);
+  background-size: 6px 6px;
+  border-radius: 20px;
+  border: 1px solid silver;
+  transform: translateY(-2px);
+}
+.home:focus,
+.projects:focus,
+.Game:focus,
+.shop:focus {
+  background-size: 6px 6px;
+  color: black;
+  font-weight: 700;
+  border: 1px solid white;
+  border-radius: 20px;
+  width: 23%;
+  background-color: mistyrose;
+  background-image: radial-gradient(darkgray 1px, transparent 1px);
+  box-shadow: 0 0 15px lightgray;
+  transition: all 0.3s ease;
+}
+.active {
+  color: black;
+  font-weight: 700;
+  border: 1px solid white;
+  border-radius: 20px;
+  width: 23%;
+  background-color: mistyrose;
+}
+.header {
+  font-family: "Times New Roman", Georgia, serif;
+  font-style: italic;
+  font-size: 35px;
+  text-align: left;
+  display: block;
+  width: fit-content;
+  opacity: 0.85;
+  padding: 10px 10px 10px 30px;
+  margin: 0px 0px 0px 30px;
+  cursor: default;
+  transition: opacity 0.3s ease;
+}
+.header:hover {
+  opacity: 1;
+}
+@media (min-width: 1000px) {
+  body {
+    padding: 0 50px 0 50px;
+  }
+  .inf {
+    margin: 0px 50px 0px 50px;
+  }
+  .type {
+    margin-left: 15%;
+    gap: 25px;
+  }
+  .idea {
+    margin-right: 5%;
+  }
+}
+.footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  font-size: 14px;
+  color: gray;
+  padding: 10px 0;
+  text-align: center;
+  cursor: default;
+}
+.box {
+  margin: 30px;
+  display: inline-block;
+  vertical-align: top;
+  background-color: transparent;
+  text-align: center;
+  height: 200px;
+  width: 200px;
+}
+.plus {
+  cursor: pointer;
+  border-radius: 16px;
+  border: 1px dashed lightgray;
+  background-color: transparent;
+  padding: 0px;
+  height: 200px;
+  width: 200px;
+  transition: all 0.3s ease;
+}
+.plus:hover {
+  border-style: solid;
+  border-color: white;
+  background-color: dimgray;
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px black;
+}
+.inf {
+  all: unset;
+  display: none;
+  position: fixed;
+  width: 100%;
+  height: 100vh;
+  left: 0;
+  top: 0;
+  max-width: 100%;
+  max-height: 100vh;
+  margin-right: 5%;
+  padding-top: 20px;
+  font-size: 22px;
+  overflow-y: hidden;
+  overflow-x: hidden;
+  box-sizing: border-box;
+  text-align: center;
+  background-color: black;
+}
+.top-nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin: 0 15%;
+  background: transparent;
+}
+.kind {
+  margin: 0 0 0 15%;
+}
+.x {
+  cursor: pointer;
+  font-size: 20px;
+  display: inline-block;
+  width: fit-content;
+  background: transparent;
+  color: darkgray;
+  transition:
+    color 0.2s ease,
+    transform 0.2s ease;
+  text-align: center;
+}
+.x:hover {
+  color: white;
+  transform: scale(1.15);
+}
+.next {
+  all: unset;
+  position: fixed;
+  bottom: 8%;
+  right: 10%;
+  padding: 25px;
+  margin-right: 0;
+  background-color: mistyrose;
+  border: 1px solid white;
+  text-align: center;
+  color: black;
+  font-weight: 600;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  opacity: 1;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.next:hover {
+  background-color: black;
+  background-image: radial-gradient(gray 1px, transparent 1px);
+  color: white;
+  background-size: 6px 6px;
+  border: 1px solid beige;
+  transform: translateY(-2px);
+}
+.back {
+  all: unset;
+  position: fixed;
+  bottom: 8%;
+  left: 10%;
+  padding: 25px;
+  background-color: transparent;
+  border: 1px solid gray;
+  color: gainsboro;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+.back:hover {
+  background-color: mistyrose;
+  color: black;
+  font-weight: 600;
+  transform: translateY(-2px);
+}
+.List {
+  display: flex;
+  flex: 1;
+  gap: 16px;
+  background: transparent;
+}
+#two,
+#three,
+#four,
+#five {
+  flex: 1;
+  border-top: 2px solid gray;
+  padding-top: 8px;
+  font-family: monospace;
+  font-style: normal;
+  font-size: 16px;
+  color: gray;
+  background: transparent;
+  white-space: nowrap;
+  transition: all 0.3s ease;
+  display: inline-block;
+  text-align: center;
+}
+#one {
+  flex: 1;
+  border-top: 2px solid white;
+  padding-top: 8px;
+  font-family: monospace;
+  font-style: normal;
+  font-size: 16px;
+  color: white;
+  background: transparent;
+  white-space: nowrap;
+  transition: all 0.3s ease;
+  display: inline-block;
+  text-align: center;
+}
+.qu {
+  font-family: "Times New Roman", Georgia, serif;
+  font-style: italic;
+  font-size: 46px;
+  padding: 50px 0px 20px 0px;
+  text-align: center;
+  margin-left: -25%;
+}
+.type {
+  display: flex;
+  gap: 100px;
+}
+.software,
+.hardware {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-size: 15px;
+  background-color: black;
+  background-image: radial-gradient(
+    rgba(123, 111, 128, 0.527) 1px,
+    transparent 1px
+  );
+  background-size: 8px 8px;
+  border: 1px solid rgba(107, 103, 105, 0.39);
+  border-radius: 16px;
+  max-width: 250px;
+  height: 200px;
+  margin-top: 5px;
+  padding: 20px;
+  cursor: pointer;
+  opacity: 0.85;
+  transition:
+    transform 0.35s ease,
+    border-color 0.3s ease,
+    background-color 0.3s ease,
+    box-shadow 0.3s ease,
+    opacity 0.3s ease;
+}
+.software div,
+.hardware div {
+  font-size: 40px;
+  text-align: center;
+  padding-bottom: 15px;
+  background-color: transparent;
+}
+.pr {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: transparent;
+  width: 70px;
+  padding: 5px;
+  transition: transform 0.4s ease;
+}
+.hd {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: transparent;
+  width: 43px;
+  padding: 5px;
+  transition: transform 0.4s ease;
+}
+.software:hover,
+.hardware:hover {
+  opacity: 1;
+  background-color: black;
+  border-color: lightgray;
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px black;
+}
+.software:hover .pr,
+.hardware:hover .hd {
+  transform: rotate(7deg) scale(1.05);
+}
+@media (max-width: 699px) {
+  body {
+    padding: 20px;
+    margin: 0px;
+  }
+  .top-nav,
+  .kind,
+  #idea {
+    margin-left: 0%;
+    margin-right: 0%;
+  }
+  .List {
+    gap: 8px;
+  }
+  #one,
+  #two,
+  #three,
+  #four,
+  #five {
+    font-size: 11px;
+  }
+  .qu {
+    font-size: 30px;
+    margin-left: 0;
+  }
+  .type {
+    gap: 20px;
+  }
+  .inf {
+    padding: 20px;
+  }
+  .software,
+  .hardware {
+    justify-content: center;
+  }
+}
+#idea {
+  display: none;
+  margin: 0 0 0 15%;
+}
+.new {
+  max-height: 100vh;
+}
+.doesnotmatter {
+  font-size: 18px;
+  text-align: left;
+  color: darkgray;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  transition: color 0.3s ease;
+}
+.doesnotmatter:hover {
+  color: white;
+}
+.input {
+  cursor: text;
+  width: 100%;
+  min-height: 150px;
+  max-height: 500px;
+  padding: 15px;
+  margin-bottom: 15px;
+  border: 1px solid gray;
+  border-radius: 20px;
+  background-color: black;
+  background-image: radial-gradient(
+    rgba(128, 128, 128, 0.473) 1px,
+    transparent 1px
+  );
+  background-size: 6px 6px;
+  color: white;
+  font-size: 18px;
+  transition:
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+  overflow-y: hidden;
+  margin-right: 5%;
+  padding-right: 20px;
+}
+.input:focus,
+.input:hover {
+  border-color: white;
+  box-shadow: 0 0 12px silver;
+}
+.input::placeholder {
+  font-family: "Times New Roman", Georgia, serif;
+  font-style: italic;
+  color: gray;
+}
+#name {
+  display: none;
+  margin: 0 0 0 40px;
+  text-align: left;
+}
+#name p {
+  font-size: 18px;
+  margin: 50px 0 50px 0;
+  text-align: left;
+  color: darkgray;
+  transition: color 0.3s ease;
+}
+#name p:hover {
+  color: white;
+}
+#untitled {
+  all: unset;
+  display: block;
+  width: 60%;
+  height: 40px;
+  line-height: 1;
+  text-align: left;
+  border-bottom: 2px solid silver;
+  padding: 0;
+  font-size: 35px;
+  color: white;
+  cursor: text;
+  transition: border-color 0.3s ease;
+}
+#untitled:focus {
+  border-bottom-color: white;
+}
+#untitled::placeholder {
+  color: gray;
+}
+.newbox.home-card {
+  display: inline-block;
+  vertical-align: top;
+  margin: 30px 10px;
+  width: 200px;
+  height: 200px;
+  padding: 20px;
+  border-radius: 16px;
+  border: 1px solid gray;
+  background-color: black;
+  background-image: radial-gradient(
+    rgba(128, 128, 128, 0.12) 1px,
+    transparent 1px
+  );
+  background-size: 8px 8px;
+  text-align: left;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+.newbox.home-card:hover {
+  transform: translateY(-4px);
+  border-color: lightgray;
+  box-shadow: 0 10px 20px black;
+}
+.newbox.home-card .row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  background: transparent;
+}
+.newbox.home-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: white;
+  margin: 0;
+}
+.newbox.home-card span {
+  font-family: monospace;
+  font-size: 11px;
+  padding: 3px 8px;
+  border-radius: 8px;
+  background-color: dimgray;
+  color: darkgray;
+}
+.newbox.home-card p {
+  font-size: 14px;
+  color: darkgray;
+  line-height: 1.4;
+}

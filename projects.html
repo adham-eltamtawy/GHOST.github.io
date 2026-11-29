@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GHOST Projects</title>
+    <link rel="stylesheet" href="projects.css" />
+    <link rel="stylesheet" href="terminal.css" />
+    <link rel="icon" type="image/png" href="G.png" />
+  </head>
+  <body>
+    <h1 class="title">GHOST</h1>
+
+    <div class="button">
+      <button class="home">Home</button>
+      <button class="projects">Projects</button>
+      <button class="Game">Game</button>
+      <button class="shop">Shop</button>
+    </div>
+
+    <div class="header">projects</div>
+
+    <div class="box">
+      <img src="plus.png" alt="Add more projects" class="plus" />
+    </div>
+
+    <div class="newbox" style="display: none"></div>
+
+    <div class="new">
+      <div class="inf">
+        <div class="top-nav">
+          <span class="x">✕</span>
+          <div class="List">
+            <div id="one">kind</div>
+            <div id="two">idea</div>
+            <div id="three">name</div>
+          </div>
+        </div>
+
+        <div class="kind">
+          <div class="qu">what kind of project is it?</div>
+          <div class="type">
+            <div class="software">
+              <img src="pr.png" alt="software" class="pr" />
+              <div>software</div>
+              software games, websites, apps, tools, bots - anything that runs
+              on a screen.
+            </div>
+
+            <div class="hardware">
+              <img src="hd.png" alt="hardware" class="hd" />
+              <div>hardware</div>
+              circuits, pcbs, keyboards, robots - anything you can hold in your
+              hand.
+            </div>
+          </div>
+        </div>
+        <button class="next">next</button>
+        <div id="idea">
+          <div class="qu">what is your idea?</div>
+          <div class="doesnotmatter">
+            it doesn't have to be big, or clever, or finished - just something
+            you'd actually enjoy building. a sentence or two is plenty.
+          </div>
+          <textarea
+            style="padding-right: 20px"
+            class="input"
+            placeholder="Explain your project as you can "
+          ></textarea>
+        </div>
+        <div id="name">
+          <p>a working title is fine - you can rename it whenever you like.</p>
+          <textarea id="untitled" placeholder="Untitled"></textarea>
+        </div>
+        <button class="back">back</button>
+      </div>
+    </div>
+
+    <footer class="footer">
+      WARNING This site is just for PRACTICE and EXPERIMENTATION, NOT REAL
+      WEBSITE, and I tried to change some designs from the real Phantom. Rights
+      reserved.© 2027 GHOST.
+    </footer>
+
+    <script src="terminal.js"></script>
+    <script src="projects.js"></script>
+  </body>
+</html>

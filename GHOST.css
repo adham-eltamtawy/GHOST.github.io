@@ -1,0 +1,207 @@
+@import url("https://googleapis.com");
+* {
+  box-sizing: border-box;
+  margin: 0;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  color: lightgray;
+  cursor: default;
+  font-weight: 400;
+}
+body {
+  background-color: black;
+  background-image: radial-gradient(
+    color-mix(in srgb, white 5%, transparent) 1px,
+    transparent 1px
+  );
+  background-size: 20px 20px;
+  min-height: 100vh;
+}
+.title {
+  font-family: "Times New Roman", Georgia, serif;
+  font-size: 50px;
+  text-align: left;
+  cursor: pointer;
+  padding: 10px 10px 10px 30px;
+  display: inline-block;
+  width: fit-content;
+  font-style: italic;
+  margin-bottom: 45px;
+  color: whitesmoke;
+  transition: 0.3s;
+}
+
+.title:hover {
+  text-shadow: 0 0 20px silver;
+  transform: scale(1.02);
+}
+
+.button {
+  padding: 10px;
+  margin-right: 0;
+  float: right;
+  width: 60%;
+  background-color: transparent;
+  text-align: right;
+  opacity: 0;
+  transform: translateY(-120px);
+  transition:
+    transform 0.6s ease,
+    opacity 0.5s ease,
+    background-color 0.3s ease;
+}
+
+.home,
+.projects,
+.Game,
+.shop {
+  height: 50px;
+  width: 20%;
+  border-radius: 30px;
+  border: 1px solid gray;
+  background-color: transparent;
+  font-size: 15px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.shop {
+  margin-right: 0;
+  text-decoration: none;
+}
+
+.home:hover,
+.projects:hover,
+.Game:hover,
+.shop:hover {
+  background-image: radial-gradient(
+    color-mix(in srgb, white 12%, transparent) 1px,
+    transparent 1px
+  );
+  background-size: 6px 6px;
+  border-radius: 20px;
+  border: 1px solid silver;
+  transform: translateY(-2px);
+}
+
+.home:focus,
+.projects:focus,
+.Game:focus,
+.shop:focus {
+  background-size: 6px 6px;
+  color: black;
+  font-weight: 700;
+  border: 1px solid white;
+  border-radius: 20px;
+  width: 23%;
+  background-color: beige;
+  background-image: radial-gradient(
+    color-mix(in srgb, black 12%, transparent) 1px,
+    transparent 1px
+  );
+  box-shadow: 0 0 15px lightgray;
+  transition: all 0.3s ease;
+}
+
+.active {
+  color: black;
+  font-weight: 700;
+  border: 1px solid white;
+  border-radius: 20px;
+  width: 23%;
+  background-color: beige;
+}
+
+.header {
+  clear: both;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 30px;
+}
+
+.table {
+  display: inline-flex;
+  gap: 40px;
+  color: white;
+  opacity: 0.85;
+  margin-left: 30px;
+  background-color: black;
+  border-radius: 16px;
+  border: 1px solid gray;
+  padding: 10px 30px;
+}
+
+.log-time,
+.review-duration,
+.frag-count {
+  font-size: 24px;
+  font-weight: 700;
+  color: white;
+}
+
+.log-status,
+.review,
+.frag-label {
+  font-size: 14px;
+  color: gray;
+}
+
+.hello {
+  font-family: "Times New Roman", Georgia, serif;
+  font-style: italic;
+  font-size: 38px;
+  color: whitesmoke;
+}
+
+.quick-cards {
+  display: flex;
+  gap: 25px;
+  padding: 30px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.q-card {
+  flex: 1;
+  min-width: 240px;
+  padding: 25px;
+  border-radius: 18px;
+  background-color: black;
+  border: 1px solid gray;
+  cursor: pointer;
+}
+
+.q-card:hover {
+  transform: translateY(-6px);
+  border-color: lightgray;
+  background-color: black;
+}
+
+.q-card h3 {
+  font-family: "Times New Roman", Georgia, serif;
+  font-style: italic;
+  font-size: 26px;
+  color: white;
+  margin-bottom: 8px;
+}
+
+.q-card p {
+  font-size: 14px;
+  color: darkgray;
+  line-height: 1.5;
+}
+
+.footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  font-size: 14px;
+  color: gray;
+  padding: 10px 0;
+  text-align: center;
+}
+
+body.light-mode .table {
+  color: whitesmoke !important;
+}

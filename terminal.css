@@ -1,0 +1,178 @@
+body.light-mode {
+  color: white;
+}
+
+.btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: black;
+  color: white;
+  border: 1px solid dimgray;
+  font-family: monospace;
+  font-size: 16px;
+  cursor: pointer;
+  z-index: 2;
+}
+
+.ghost-term {
+  display: none;
+  position: fixed;
+  bottom: 75px;
+  right: 20px;
+  width: 400px;
+  max-width: 90%;
+  height: 300px;
+  background: black;
+  color: white;
+  border: 1px solid dimgray;
+  border-radius: 10px;
+  z-index: 1;
+  flex-direction: column;
+  font-family: monospace;
+}
+
+.ghost-term.open {
+  display: flex;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 12px;
+  background: darkslategray;
+  color: white;
+  font-size: 13px;
+  border-bottom: 1px solid gray;
+}
+
+.close-btn {
+  cursor: pointer;
+  color: white;
+}
+
+.body {
+  flex: 1;
+  padding: 10px;
+  overflow-y: auto;
+  font-size: 13px;
+  color: white;
+}
+
+body p {
+  margin: 4px 0;
+  color: white;
+}
+
+.bottom {
+  display: flex;
+  padding: 8px 10px;
+  border-top: 1px solid gray;
+  background: black;
+}
+
+.bottom span {
+  color: limegreen;
+  margin-right: 8px;
+}
+
+.bottom input {
+  flex: 1;
+  background: none;
+  border: none;
+  outline: none;
+  color: white;
+  font-family: monospace;
+}
+
+body.light-mode {
+  background: lavender !important;
+  color: black !important;
+}
+
+body.light-mode .title,
+body.light-mode .header,
+body.light-mode .hello,
+body.light-mode .Shop {
+  color: black !important;
+}
+
+body.light-mode .home,
+body.light-mode .projects,
+body.light-mode .Game,
+body.light-mode .shop {
+  border-color: silver !important;
+  background: gainsboro !important;
+  color: black !important;
+}
+
+body.light-mode .active {
+  background: black !important;
+  color: white !important;
+}
+
+body.light-mode p {
+  color: black !important;
+}
+
+body.light-mode button {
+  border-color: black;
+  color: black !important;
+  background-color: white;
+}
+
+body.light-mode .ghost-term {
+  background: black !important;
+  color: white !important;
+  border-color: white !important;
+  box-shadow: 0 10px 25px black;
+}
+
+body.light-mode .ghost-term p,
+body.light-mode .ghost-term .body,
+body.light-mode .ghost-term input {
+  color: white !important;
+  border-color: white !important;
+}
+
+body.light-mode .btn {
+  background: black !important;
+  color: white !important;
+  box-shadow: 0 4px 12px black;
+}
+
+body.light-mode .inf {
+  border-color: black;
+  color: black !important;
+  background-color: honeydew;
+}
+
+body.light-mode .inf .list {
+  border-color: black;
+  color: black !important;
+}
+
+body.light-mode .active {
+  background-color: dimgray !important;
+  color: white !important;
+}
+
+body.light-mode #untitled {
+  color: black !important;
+}
+
+body.light-mode .table p {
+  color: white !important;
+}
+
+body.light-mode .q-card p {
+  color: white !important;
+}
+
+body.light-mode .newbox.home-card p {
+  color: white !important;
+  font-size: 25px;
+}

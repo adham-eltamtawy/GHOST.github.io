@@ -1,0 +1,342 @@
+@import url("https://googleapis.com");
+* {
+  box-sizing: border-box;
+  margin: 0;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  color: lightgray;
+  cursor: default;
+  font-weight: 400;
+}
+body {
+  background-color: black;
+  background-image: radial-gradient(
+    color-mix(in srgb, white 5%, transparent) 1px,
+    transparent 1px
+  );
+  background-size: 20px 20px;
+  min-height: 100vh;
+}
+.title {
+  font-family: "Times New Roman", Georgia, serif;
+  font-size: 50px;
+  text-align: left;
+  cursor: pointer;
+  padding: 10px 10px 10px 30px;
+  display: inline-block;
+  width: fit-content;
+  font-style: italic;
+  margin-bottom: 45px;
+  color: whitesmoke;
+  transition: 0.3s;
+}
+
+.title:hover {
+  text-shadow: 0 0 20px silver;
+  transform: scale(1.02);
+}
+
+.button {
+  padding: 10px;
+  margin-right: 0;
+  float: right;
+  width: 60%;
+  background-color: transparent;
+  text-align: right;
+  opacity: 0;
+  transform: translateY(-120px);
+  transition:
+    transform 0.6s ease,
+    opacity 0.5s ease,
+    background-color 0.3s ease;
+}
+
+.home,
+.projects,
+.Game,
+.shop {
+  height: 50px;
+  width: 20%;
+  border-radius: 30px;
+  border: 1px solid gray;
+  background-color: transparent;
+  font-size: 15px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.shop {
+  margin-right: 0;
+  text-decoration: none;
+}
+
+.home:hover,
+.projects:hover,
+.Game:hover,
+.shop:hover {
+  background-image: radial-gradient(
+    color-mix(in srgb, white 12%, transparent) 1px,
+    transparent 1px
+  );
+  background-size: 6px 6px;
+  border-radius: 20px;
+  border: 1px solid silver;
+  transform: translateY(-2px);
+}
+
+.home:focus,
+.projects:focus,
+.Game:focus,
+.shop:focus {
+  background-size: 6px 6px;
+  color: black;
+  font-weight: 700;
+  border: 1px solid white;
+  border-radius: 20px;
+  width: 23%;
+  background-color: beige;
+  background-image: radial-gradient(
+    color-mix(in srgb, black 12%, transparent) 1px,
+    transparent 1px
+  );
+  box-shadow: 0 0 15px lightgray;
+  transition: all 0.3s ease;
+}
+
+.active {
+  color: black;
+  font-weight: 700;
+  border: 1px solid white;
+  border-radius: 20px;
+  width: 23%;
+  background-color: beige;
+}
+
+.header {
+  font-family: "Times New Roman", Georgia, serif;
+  font-style: italic;
+  font-size: 35px;
+  text-align: left;
+  display: block;
+  width: fit-content;
+  opacity: 0.85;
+  padding: 10px 10px 10px 30px;
+  margin: 0px 0px 0px 30px;
+  transition: opacity 0.3s ease;
+}
+
+.header:hover {
+  opacity: 1;
+}
+
+.qu {
+  text-align: center;
+  font-size: 24px;
+  font-weight: 600;
+  color: lightgray;
+  margin: 10px;
+}
+
+.explain {
+  color: darkgray;
+  padding: 30px 50px;
+  font-size: 20px;
+  transition: color 0.3s ease;
+}
+
+.explain:hover {
+  color: white;
+}
+
+.total {
+  min-height: 20px;
+  font-size: 36px;
+  display: inline-block;
+  max-width: fit-content;
+  margin: 0 30% 0 50px;
+  border: 1px solid gray;
+  border-radius: 25px;
+  padding: 10px;
+  background-color: transparent;
+  background-image: radial-gradient(
+    color-mix(in srgb, white 6%, transparent) 1px,
+    transparent 1px
+  );
+  background-size: 8px 8px;
+  box-shadow: 0 8px 20px black;
+}
+
+@media (max-width: 768px) {
+  .total {
+    margin: 0 10% 0 50px;
+  }
+}
+@media (max-width: 468px) {
+  .total {
+    margin: 0 5% 0 50px;
+  }
+}
+
+.total p {
+  font-family: "Times New Roman", Georgia, serif;
+  font-style: italic;
+  color: white;
+}
+
+.launch {
+  cursor: pointer;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px 30px;
+  height: 50px;
+  max-width: fit-content;
+  color: black;
+  font-weight: 700;
+  font-size: 18px;
+  border: 1px solid white;
+  border-radius: 20px;
+  background-color: beige;
+  background-image: radial-gradient(
+    color-mix(in srgb, black 10%, transparent) 1px,
+    transparent 1px
+  );
+  background-size: 6px 6px;
+  box-shadow: 0 0 15px lightgray;
+  transition: all 0.3s ease;
+}
+
+.launch:hover {
+  background-color: rgb(197, 175, 175);
+  background-image: radial-gradient(
+    color-mix(in srgb, white 12%, transparent) 1px,
+    transparent 1px
+  );
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 0 20px silver;
+}
+
+.footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  font-size: 14px;
+  color: gray;
+  padding: 10px 0;
+  text-align: center;
+}
+
+.gm {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: black;
+  margin: 0;
+  padding: 0;
+  z-index: 9999;
+}
+
+.top-bar {
+  position: absolute;
+  top: 15px;
+  left: 20px;
+  right: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: transparent;
+  z-index: 10000;
+  pointer-events: none;
+}
+
+.score-box,
+.exit-btn {
+  pointer-events: auto;
+}
+
+.score-box {
+  font-size: 22px;
+  font-weight: 600;
+  padding: 10px 25px;
+  border: 1px solid gray;
+  border-radius: 15px;
+  background-color: black;
+  box-shadow: 0 4px 15px black;
+}
+
+.score-box span {
+  background: transparent;
+  font-weight: 700;
+  color: white;
+}
+
+.exit-btn {
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 600;
+  padding: 10px 25px;
+  border: 1px solid gray;
+  border-radius: 15px;
+  background-color: black;
+  transition: all 0.3s ease;
+}
+
+.exit-btn:hover {
+  background-color: beige;
+  color: black;
+  border-color: white;
+  transform: translateY(-2px);
+}
+
+.area {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  background-color: black;
+  background-image: radial-gradient(
+    color-mix(in srgb, white 6%, transparent) 1px,
+    transparent 1px
+  );
+  background-size: 14px 14px;
+  overflow: hidden;
+}
+
+.ghost {
+  position: absolute;
+  font-size: 42px;
+  background: transparent;
+  cursor: pointer;
+  -webkit-user-select: none;
+  user-select: none;
+  filter: drop-shadow(0 0 12px silver);
+  animation: floatGhost 0.8s ease-in-out infinite alternate;
+  transition: transform 0.15s ease;
+}
+
+@keyframes floatGhost {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-8px);
+  }
+}
+
+.ghost:hover {
+  transform: scale(1.25);
+  filter: drop-shadow(0 0 18px white);
+}
+
+@media (min-width: 1000px) {
+  body {
+    padding: 0 50px;
+  }
+}

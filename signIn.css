@@ -1,0 +1,153 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Times New Roman", Georgia, serif;
+  font-style: italic;
+  cursor: default;
+}
+
+body,
+input,
+button,
+textarea,
+select {
+  background-color: black;
+  font-family: "Times New Roman", Georgia, serif;
+  font-style: italic;
+  color: whitesmoke;
+}
+
+input::placeholder {
+  font-family: "Times New Roman", Georgia, serif;
+  font-style: italic;
+  color: darkgray;
+}
+
+.title {
+  font-size: 100px;
+  font-weight: 400;
+  letter-spacing: 1px;
+  color: whitesmoke;
+  padding: 10px 10px 10px 30px;
+  cursor: pointer;
+}
+
+.subtitle {
+  font-size: 28px;
+  font-weight: 400;
+  color: darkgray;
+  padding: 10px 10px 10px 30px;
+}
+
+.log-in {
+  padding: 20px 0 20px 30px;
+  width: 380px;
+}
+
+.input {
+  width: 350px;
+  height: 43px;
+  padding: 10px 16px;
+  margin-bottom: 15px;
+  border: 1px solid color-mix(in srgb, whitesmoke 30%, transparent);
+  border-radius: 20px;
+  background-color: color-mix(in srgb, gray 30%, black);
+  background-image: radial-gradient(
+    color-mix(in srgb, white 6%, transparent) 1px,
+    transparent 1px
+  );
+  background-size: 6px 6px;
+  color: whitesmoke;
+  font-size: 20px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.input:focus,
+.input:hover {
+  border-color: whitesmoke;
+  box-shadow: 0 0 5px color-mix(in srgb, whitesmoke 50%, transparent);
+}
+
+.buttons-row {
+  display: flex;
+  gap: 20px;
+  width: 350px;
+}
+
+.button-sign-in,
+.button-sign-up {
+  width: 165px;
+  height: 43px;
+  font-size: 22px;
+  border: 2px solid lightgray;
+  border-radius: 20px;
+  cursor: pointer;
+  background-size: 6px 6px;
+  transition: all 0.3s ease;
+  opacity: 0;
+  transform: scale(0.9) translateY(-15px);
+}
+
+.button-sign-in {
+  background-color: beige;
+  background-image: radial-gradient(
+    color-mix(in srgb, black 6%, transparent) 1px,
+    transparent 1px
+  );
+  color: rgb(20, 19, 19);
+}
+
+.button-sign-in:hover {
+  background-color: rgb(19, 17, 17);
+  background-image: radial-gradient(
+    color-mix(in srgb, white 6%, transparent) 1px,
+    transparent 1px
+  );
+  color: whitesmoke;
+  transform: scale(1.05);
+}
+
+.button-sign-up {
+  background-color: rgb(207, 197, 197);
+  background-image: radial-gradient(
+    color-mix(in srgb, white 6%, transparent) 1px,
+    transparent 1px
+  );
+  color: rgb(12, 12, 12);
+}
+
+.button-sign-up:hover {
+  background-color: rgb(10, 10, 10);
+  background-image: radial-gradient(
+    color-mix(in srgb, black 6%, transparent) 1px,
+    transparent 1px
+  );
+  color: rgb(223, 208, 208);
+  transform: scale(1.05);
+}
+
+.question {
+  font-size: 28px;
+  color: whitesmoke;
+  padding: 10px 10px 10px 30px;
+}
+
+.footer {
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  font-size: 16px;
+  color: darkgray;
+  padding: 10px 0;
+  text-align: center;
+  cursor: pointer;
+}
+
+.prizes {
+  font-size: 28px;
+  color: whitesmoke;
+  padding: 10px 10px 10px 10px;
+  cursor: pointer;
+}
