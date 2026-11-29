@@ -55,7 +55,7 @@ if (Game) {
     if (projects) projects.classList.remove("active");
     if (shop) shop.classList.remove("active");
     Game.classList.add("active");
-    window.location.href = "Game.html";
+    window.location.href = "game.html";
   });
 }
 

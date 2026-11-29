@@ -88,7 +88,7 @@ if (shop) {
 
 if (Game) {
   Game.addEventListener("click", function () {
-    window.location.href = "Game.html";
+    window.location.href = "game.html";
   });
 }
 

@@ -28,7 +28,7 @@ shop.addEventListener("click", () => {
   window.location.href = "shop.html";
 });
 Game.addEventListener("click", () => {
-  window.location.href = "Game.html";
+  window.location.href = "game.html";
 });
 projects.addEventListener("click", () => {
   window.location.href = "projects.html";
