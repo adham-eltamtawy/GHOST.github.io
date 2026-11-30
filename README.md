@@ -15,13 +15,13 @@
 ## Built With
 * **HTML5** – Pages (`index`, `GHOST`, `terminal`, `game`, `shop`, `projects`)
 * **CSS3** – Dark designs like Phantom with a light theme if you like in the terminal
-* **JavaScript (Vanilla JS Without frameworks)** – Terminal , mini-game, shop, email validation, and LocalStorage and projects creation.
+* **JavaScript (Vanilla JS Without frameworks)** –` Terminal , mini-game, shop, email validation, and LocalStorage` and projects creation.
 
 ## When I Used AI
 * I used AI for about **20% to 25%** of the project, mainly to solve bugs I faced in JavaScript especially in `project.js`, which took me around 6 hours to finish since I started learning JavaScript from about a month  and this is my first JS website.
 * AI suggested using `radial-gradient` for styling (you can see it used across my CSS files).
 * I used AI for help with the terminal design.
-* Whenever AI helped me with JavaScript functions, I didn't copy-paste blindly; I used it to understand and fix my mistakes like setTimeOut() there are many of it inside each other and also functions in the shop.
+* Whenever AI helped me with JavaScript functions, I didn't copy-paste blindly; I used it to understand and fix my mistakes like `setTimeOut()` there are many of it inside each other and also functions in the shop.
 * I know that may be 32 hours it big time for that code but that is because it is 85% hand type  I assure you that I didnot use Ai so the project time is pretty big (32 hours) It seems big but it doesnot.
   
 
