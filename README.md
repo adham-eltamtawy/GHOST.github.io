@@ -1,16 +1,16 @@
 # GHOST
 
-> A Phantom-inspired practice website with new features like a built-in web terminal and a mini-game to collect fragments. (Fictional project for practice and experimentation).
+> A practice website with new features like a web terminal and a mini-game to collect fragments. 
 
 ## Project Links
 * **Live Demo:** https://adham-eltamtawy.github.io/GHOST.github.io/
 * **Source Code:** https://github.com/adham-eltamtawy/GHOST.github.io
 
 ## Key Features
-* **Web Terminal:** Run commands and interact with the website through an integrated terminal.
+* **Web Terminal:** Run commands and open any page in the website through a terminal.
 * **Fragment Collector Game:** Play a mini-game to earn and collect fragments quickly instead of waiting for hours.
-* **Virtual Shop & Projects Hub:** Browse rewards in the shop using your fragments and manage your projects.
-* **Custom Authentication:** Sign In and Sign Up system with `@gmail.com` validation, modal alerts, and `LocalStorage` to save your progress.
+* **Virtual Shop:** Get rewards in the shop using your fragments and manage your projects.
+* **Custom Authentication:** Sign In and Sign Up system with `@gmail.com` validation,  and `LocalStorage` to save your progress.
 
 ## Built With
 * **HTML5** – Pages (`index`, `GHOST`, `terminal`, `game`, `shop`, `projects`)
