@@ -18,11 +18,11 @@
 * **JavaScript (Vanilla JS Without frameworks)** –` Terminal , mini-game, shop, email validation, and LocalStorage` and projects creation.
 
 ## When I Used AI
-* I used AI for about **20% to 25%** of the project, mainly to solve bugs I faced in JavaScript especially in `project.js`, which took me around 6 hours to finish since I started learning JavaScript from about a month  and this is my first JS website.
+* I used AI for about **15% to 20%** of the project, mainly to solve bugs I faced in JavaScript especially in `project.js`, which took me around 6 hours to finish since I started learning JavaScript from about a month  and this is my first JS website.
 * AI suggested using `radial-gradient` and `animation-timeline: view()` for styling (you can see it used across my CSS files).
-* I used AI for help with the terminal design.
-* Whenever AI helped me with JavaScript functions, I didn't copy-paste blindly; I used it to understand and fix my mistakes like `setTimeOut()` there are many of it inside each other and also functions in the shop.
-* I know that may be 32 hours it big time for that code but that is because it is 85% hand type  I assure you that I didnot use Ai so the project time is pretty big (32 hours) It seems big but it doesnot.
+* I used AI for helping me with the terminal design ides .
+* Whenever AI helped me with JavaScript functions, I didn't copy-paste blindly; I used it to understand and fix my mistakes like `setTimeOut()` there are many of it inside each other (nested) and also functions in the shop.
+* I assure you that I explained all my AI usage as I am new in programming JS.
   
 
 
@@ -30,12 +30,19 @@
 1. Click the green **Code** button at the top of this page and select **Download ZIP**.
 2. Extract the folder and open `index.html` in any web browser.
 
-## Photoes
-I also added photoes for easy reviewing I wish you like my project I know it is not perfect but good 
+## Photos
+I also added photos for easy reviewing I wish you like my project I know it is not perfect but good 
+![Authentication Page](Screenshot%202026-12-13%20145504.png)
+![Home Page](Screenshot%202026-12-13%20145222.png)
+![Features Overview](Screenshot%202026-12-13%20145244.png)
+![Web Terminal](Screenshot%202026-12-13%20145308.png)
+![Fragment Collector Game](Screenshot%202026-12-13%20145345.png)
+![Virtual Shop](Screenshot%202026-12-13%20145405.png)
+![Projects](Screenshot%202026-12-13%20145445.png)
 
 ## Author
 * **Adham Eltamtawy** – https://github.com/adham-eltamtawy
 
 
 ## Finally
-* I really enjoyed programming this web it may be seen not perfect but there are more will be better I hope you accept it so i buy a raspberry THANKS!
+* I really enjoyed programming this web it may be seen not perfect but there are more will be better THANKS!
