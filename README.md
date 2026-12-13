@@ -35,11 +35,17 @@
 ## Photos
 I also added photos for easy reviewing I wish you like my project I know it is not perfect but good 
 ![Authentication Page](Screenshot%202026-12-13%20145504.png)
+
 ![Home Page](Screenshot%202026-12-13%20145222.png)
+
 ![Features Overview](Screenshot%202026-12-13%20145244.png)
+
 ![Web Terminal](Screenshot%202026-12-13%20145308.png)
+
 ![Fragment Collector Game](Screenshot%202026-12-13%20145345.png)
+
 ![Virtual Shop](Screenshot%202026-12-13%20145405.png)
+
 ![Projects](Screenshot%202026-12-13%20145445.png)
 
 ## Author
@@ -49,3 +55,5 @@ I also added photos for easy reviewing I wish you like my project I know it is n
 ## Finally
 * I really enjoyed programming this web it may be seen not perfect but there are more will be better THANKS!
 
+## Note
+I have edited in the readme several times after shipping
