@@ -10,7 +10,7 @@
 * **Web Terminal:** Run commands and open any page in the website through a terminal there are many commands you will use.
 * **Fragment Collector Game:** Play a mini-game to earn and collect fragments quickly instead of waiting for hours when you catch one ghost = 1 fragment.
 * **Virtual Shop:** Get rewards in the shop using your fragments and manage your projects there are all phantom shop items.
-* **Custom Authentication:** Sign In and Sign Up system with @gmail.com validation,  and LocalStorage to save your progress.
+* ** Authentication:** Sign In and Sign Up system with @gmail.com validation,  and LocalStorage to save your progress.
 
 ## Built With
 * **HTML5** – Pages (`index`, `GHOST`, `terminal`, `game`, `shop`, `projects`)
@@ -23,7 +23,9 @@
 * I used AI for helping me with the terminal design ides .
 * Whenever AI helped me with JavaScript functions, I didn't copy-paste blindly; I used it to understand and fix my mistakes like `setTimeOut()` there are many of it inside each other (nested) and also functions in the shop.
 * I assure you that I explained all my AI usage as I am new in programming JS.
-  
+* I spent around **32 hours** (tracked on Hackatime) building this project because I am still a beginner in JavaScript and spent a lot of time learning, testing, and debugging every feature.
+
+
 
 
 ## How to Run Locally
@@ -46,3 +48,4 @@ I also added photos for easy reviewing I wish you like my project I know it is n
 
 ## Finally
 * I really enjoyed programming this web it may be seen not perfect but there are more will be better THANKS!
+
