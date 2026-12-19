@@ -1,11 +1,14 @@
 
 # GHOST
 
-> A practice website with new features like a web terminal and a mini-game with sound effect!!!!! to collect fragments.
+> A practice website with new features like a web terminal` and a `mini-game`with `sound effect!` to collect fragments.
 
 ## Project Links
 * **Live Demo:** https://adham-eltamtawy.github.io/GHOST.github.io/
 * **Source Code:** https://github.com/adham-eltamtawy/GHOST.github.io
+
+## Total Hours: `35h`
+* After the second reship, I fixed several UI/UX issues—including colors, font sizes, and element positioning—since I had initially tested the website in a half-screen view. I hope this covers everything needed for `full approval!`
 
 
 ##  Screenshots
