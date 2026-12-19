@@ -59,4 +59,4 @@
 * **Adham Eltamtawy** – https://github.com/adham-eltamtawy
 
 ## Finally
-I really enjoyed building this website. It may not be perfect yet, but I am continuing to learn and improve. Thank you for reviewing my project!
+I truly enjoyed building this website, so I sincerely hope you will accept this work `which took 35 hours to complete!` That said, I continue to learn and grow. Thank you for reviewing this project, which is very dear to me!
