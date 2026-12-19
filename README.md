@@ -1,3 +1,5 @@
+<img width="1342" height="621" alt="Screenshot 2026-12-19 080106" src="https://github.com/user-attachments/assets/a31ae5bb-ed63-4051-9d30-66d0672e5721" />
+<img width="1342" height="621" alt="Screenshot 2026-12-19 080106" src="https://github.com/user-attachments/assets/caa51df0-2797-466e-a6ef-23a5bbbce075" />
 # GHOST
 
 > A practice website with new features like a web terminal and a mini-game with sound effect!!!!! to collect fragments.
@@ -14,9 +16,15 @@ The sign in page after adding reviewing button
 
 | Feature View 1 | Feature View 2 |
 | :---: | :---: |
-| <img width="400" alt="Screenshot 2" src="https://github.com/user-attachments/assets/ce7bc819-dea3-4bc2-9257-86db89c1e376" /> | <img width="400" alt="Screenshot 3" src="https://github.com/user-attachments/assets/ff268bc7-9fa4-4c24-8943-c1bdbf4b47a5" /> |
+| <img width="1352" height="621" alt="Screenshot 2026-12-19 075726" src="https://github.com/user-attachments/assets/c6da87e2-e943-4460-a5ae-5c79b8cee802" />
+| <img width="400" alt="Screenshot 3" src="https://github.com/user-attachments/assets/ff268bc7-9fa4-4c24-8943-c1bdbf4b47a5" /> |
 | <img width="400" alt="Screenshot 4" src="https://github.com/user-attachments/assets/8b5601d7-bad4-48d1-b8bb-5020c8709b1f" /> | <img width="400" alt="Screenshot 5" src="https://github.com/user-attachments/assets/71ac6507-8b1d-41ae-b5bc-befae3c922e8" /> |
-| <img width="400" alt="Screenshot 6" src="https://github.com/user-attachments/assets/413f7804-1414-4289-8f54-c7bc9875b92c" /> | <img width="400" alt="Screenshot 7" src="https://github.com/user-attachments/assets/ba64b462-6fe1-40d9-a86f-51876b7a141b" /> |
+<img width="1365" height="629" alt="Screenshot 2026-12-19 075801" src="https://github.com/user-attachments/assets/05600d51-e5b3-4213-8462-cfea8fa2ce46" />
+
+| <img width="400" alt="Screenshot 6" src="https://github.com/user-attachments/assets/413f7804-1414-4289-8f54-c7bc9875b92c" /> |<img width="400" alt="Screenshot 7" src="https://github.com/user-attachments/assets/ba64b462-6fe1-40d9-a86f-51876b7a141b" /> |
+
+<img width="1342" height="621" alt="image" src="https://github.com/user-attachments/assets/38dff521-80be-4b89-ba6c-25632ec2ee49"/> 
+<img width="1339" height="623" alt="Screenshot 2026-12-19 080047" src="https://github.com/user-attachments/assets/70253060-e08f-4cea-a233-2b6b0a5f8a16" />
 
 ## Key Features
 * **Web Terminal:** Run commands and navigate to any page on the website through an interactive terminal.
