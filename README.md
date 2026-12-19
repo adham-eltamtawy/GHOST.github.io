@@ -29,7 +29,7 @@
 
 
 ## Key Features
-* **Web Terminal:** Run commands and navigate to any page on the website through an interactive terminal.
+* **Web Terminal:** Run commands and navigate to any page on the website through an interactive terminal and also change the theme to white .
 * **Fragment Collector Game:** Play a mini-game to earn and collect fragments quickly instead of waiting for hours (1 caught ghost = 1 fragment) (1 golden = 5 fragment).
 * **Virtual Shop:** Redeem rewards in the shop using your collected fragments and manage your projects.
 * **Custom Authentication:** Sign In and Sign Up system with `@gmail.com` validation and `localStorage` or be the reviewer button.
