@@ -41,8 +41,7 @@ function showProjects() {
     card.style.display = "inline-block";
     card.style.opacity = "0";
     card.style.transform = "translateY(14px) scale(0.96)";
-    card.style.transition =
-      "opacity 0.45s cubic-bezier(0.2, 0.9, 0.3, 1), transform 0.45s cubic-bezier(0.2, 0.9, 0.3, 1)";
+    card.style.transition = "0.4s ease";
     card.style.position = "relative";
 
     card.innerHTML =
@@ -131,29 +130,28 @@ window.addEventListener("DOMContentLoaded", function () {
 });
 
 if (title) {
-  title.style.cursor = "pointer";
-  title.addEventListener("click", function () {
+  title.onclick = function () {
     window.location.href = "GHOST.html";
-  });
+  };
 }
 if (Home) {
-  Home.addEventListener("click", function () {
+  Home.onclick = function () {
     window.location.href = "GHOST.html";
-  });
+  };
 }
 if (shop) {
-  shop.addEventListener("click", function () {
+  shop.onclick = function () {
     window.location.href = "shop.html";
-  });
+  };
 }
 if (Game) {
-  Game.addEventListener("click", function () {
+  Game.onclick = function () {
     window.location.href = "game.html";
-  });
+  };
 }
 
 if (plus) {
-  plus.addEventListener("click", function () {
+  plus.onclick = function () {
     box.style.display = "none";
     title.style.display = "none";
     button.style.display = "none";
@@ -181,7 +179,7 @@ if (plus) {
       inf.style.display = "block";
       inf.style.height = "100vh";
       inf.style.zIndex = "9999";
-      inf.style.transition = "opacity 0.5s cubic-bezier(0.22, 1, 0.36, 1)";
+      inf.style.transition = "opacity 0.45s ease";
       setTimeout(function () {
         inf.style.opacity = "1";
       }, 20);
@@ -205,13 +203,12 @@ if (plus) {
         hard.style.transform = "translateY(0) scale(1)";
       }
     }, 320);
-  });
+  };
 }
 
 function goIdea(newType) {
   type = newType;
-  kind.style.transition =
-    "opacity 0.38s cubic-bezier(0.4, 0, 0.2, 1), transform 0.38s cubic-bezier(0.4, 0, 0.2, 1)";
+  kind.style.transition = "0.35s ease";
   kind.style.opacity = "0";
   kind.style.transform = "translateY(-14px)";
 
@@ -222,8 +219,7 @@ function goIdea(newType) {
     idea.style.display = "block";
     idea.style.height = "auto";
     setTimeout(function () {
-      idea.style.transition =
-        "opacity 0.45s cubic-bezier(0.19, 1, 0.22, 1), transform 0.45s cubic-bezier(0.19, 1, 0.22, 1)";
+      idea.style.transition = "0.4s ease";
       idea.style.opacity = "1";
       idea.style.transform = "translateY(0)";
       two.style.borderTop = "2px solid white";
@@ -233,7 +229,7 @@ function goIdea(newType) {
 }
 
 if (soft) {
-  soft.addEventListener("click", function () {
+  soft.onclick = function () {
     soft.style.border = "2px solid white";
     soft.style.opacity = "1";
     soft.style.backgroundColor = "#242424";
@@ -243,11 +239,11 @@ if (soft) {
     setTimeout(function () {
       goIdea("software");
     }, 280);
-  });
+  };
 }
 
 if (hard) {
-  hard.addEventListener("click", function () {
+  hard.onclick = function () {
     hard.style.border = "2px solid white";
     hard.style.opacity = "1";
     hard.style.backgroundColor = "#242424";
@@ -257,13 +253,17 @@ if (hard) {
     setTimeout(function () {
       goIdea("hardware");
     }, 280);
-  });
+  };
 }
 
 function updateCard() {
   if (!newbox) return;
-  let t = untitled.value.trim() || "Untitled";
-  let d = textarea.value.trim() || "Your project idea preview...";
+  let t =
+    untitled && untitled.value.trim() ? untitled.value.trim() : "Untitled";
+  let d =
+    textarea && textarea.value.trim()
+      ? textarea.value.trim()
+      : "Your project idea preview...";
   newbox.innerHTML =
     '<div class="row">' +
     "<h3>" +
@@ -279,32 +279,35 @@ function updateCard() {
 }
 
 if (textarea) {
-  textarea.addEventListener("input", updateCard);
+  textarea.oninput = updateCard;
 }
 
 if (untitled) {
-  untitled.addEventListener("input", updateCard);
+  untitled.oninput = updateCard;
 }
 
 if (next) {
-  next.addEventListener("click", function () {
-    if (Name.style.display == "block") {
-      let finalTitle = untitled.value.trim() || "Untitled";
+  next.onclick = function () {
+    if (Name && Name.style.display == "block") {
+      let finalTitle =
+        untitled && untitled.value.trim() ? untitled.value.trim() : "Untitled";
+      let finalIdea =
+        textarea && textarea.value.trim() ? textarea.value.trim() : "";
+
       let data = localStorage.getItem("ghostProjects");
       let list = data ? JSON.parse(data) : [];
       list.push({
         title: finalTitle,
         type: type,
-        idea: textarea.value.trim(),
+        idea: finalIdea,
       });
       localStorage.setItem("ghostProjects", JSON.stringify(list));
 
-      untitled.value = "";
-      textarea.value = "";
+      if (untitled) untitled.value = "";
+      if (textarea) textarea.value = "";
       hideAll();
-    } else if (idea.style.display == "block") {
-      idea.style.transition =
-        "opacity 0.38s cubic-bezier(0.4, 0, 0.2, 1), transform 0.38s cubic-bezier(0.4, 0, 0.2, 1)";
+    } else if (idea && idea.style.display == "block") {
+      idea.style.transition = "0.35s ease";
       idea.style.opacity = "0";
       idea.style.transform = "translateY(-14px)";
 
@@ -315,7 +318,7 @@ if (next) {
         Name.style.opacity = "0";
         Name.style.transform = "translateY(16px)";
         Name.style.display = "block";
-        Name.style.height = "100vh";
+        Name.style.height = "auto";
         if (newbox) {
           Name.appendChild(newbox);
           newbox.classList.remove("home-card");
@@ -324,23 +327,21 @@ if (next) {
           updateCard();
         }
         setTimeout(function () {
-          Name.style.transition =
-            "opacity 0.42s cubic-bezier(0.19, 1, 0.22, 1), transform 0.42s cubic-bezier(0.19, 1, 0.22, 1)";
+          Name.style.transition = "0.4s ease";
           Name.style.opacity = "1";
           Name.style.transform = "translateY(0)";
         }, 20);
       }, 360);
-    } else if (kind.style.display != "none") {
+    } else if (kind && kind.style.display != "none") {
       goIdea(type);
     }
-  });
+  };
 }
 
 if (back) {
-  back.addEventListener("click", function () {
-    if (Name.style.display == "block") {
-      Name.style.transition =
-        "opacity 0.38s cubic-bezier(0.4, 0, 0.2, 1), transform 0.38s cubic-bezier(0.4, 0, 0.2, 1)";
+  back.onclick = function () {
+    if (Name && Name.style.display == "block") {
+      Name.style.transition = "0.35s ease";
       Name.style.opacity = "0";
       Name.style.transform = "translateY(14px)";
 
@@ -351,17 +352,15 @@ if (back) {
         idea.style.display = "block";
         idea.style.height = "auto";
         setTimeout(function () {
-          idea.style.transition =
-            "opacity 0.42s cubic-bezier(0.19, 1, 0.22, 1), transform 0.42s cubic-bezier(0.19, 1, 0.22, 1)";
+          idea.style.transition = "0.4s ease";
           idea.style.opacity = "1";
           idea.style.transform = "translateY(0)";
           three.style.borderTop = "2px solid #444444";
           three.style.color = "#e0d2d273";
         }, 20);
       }, 360);
-    } else if (idea.style.display == "block") {
-      idea.style.transition =
-        "opacity 0.38s cubic-bezier(0.4, 0, 0.2, 1), transform 0.38s cubic-bezier(0.4, 0, 0.2, 1)";
+    } else if (idea && idea.style.display == "block") {
+      idea.style.transition = "0.35s ease";
       idea.style.opacity = "0";
       idea.style.transform = "translateY(14px)";
 
@@ -371,8 +370,7 @@ if (back) {
         kind.style.transform = "translateY(-14px)";
         kind.style.display = "flex";
         setTimeout(function () {
-          kind.style.transition =
-            "opacity 0.42s cubic-bezier(0.19, 1, 0.22, 1), transform 0.42s cubic-bezier(0.19, 1, 0.22, 1)";
+          kind.style.transition = "0.4s ease";
           kind.style.opacity = "1";
           kind.style.transform = "translateY(0)";
           two.style.borderTop = "2px solid #444444";
@@ -382,11 +380,11 @@ if (back) {
     } else {
       hideAll();
     }
-  });
+  };
 }
 
 if (x) {
-  x.addEventListener("click", function () {
+  x.onclick = function () {
     hideAll();
-  });
+  };
 }

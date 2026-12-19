@@ -9,10 +9,10 @@
 body {
   background-color: black;
   background-image: radial-gradient(
-    color-mix(in srgb, white 5%, transparent) 1px,
+    rgba(235, 235, 235, 0.06) 1px,
     transparent 1px
   );
-  background-size: 20px 20px;
+  background-size: 21px 21px;
   min-height: 100vh;
 }
 .title {
@@ -27,8 +27,8 @@ body {
   margin-bottom: 45px;
   color: whitesmoke;
   transition:
-    text-shadow 0.42s cubic-bezier(0.25, 0.8, 0.25, 1),
-    transform 0.36s cubic-bezier(0.34, 1.56, 0.64, 1);
+    text-shadow 0.35s ease,
+    transform 0.35s ease;
 }
 
 .title:hover {
@@ -49,9 +49,9 @@ body {
   opacity: 0;
   transform: translateY(-120px);
   transition:
-    transform 0.72s cubic-bezier(0.16, 1, 0.3, 1),
-    opacity 0.58s ease-out,
-    background-color 0.35s ease;
+    transform 0.6s ease-out,
+    opacity 0.55s ease-out,
+    background-color 0.3s ease;
 }
 
 .home,
@@ -68,7 +68,7 @@ body {
   font-size: 14px;
   font-weight: 500;
   cursor: pointer;
-  transition: all 0.4s cubic-bezier(0.2, 0.9, 0.3, 1);
+  transition: all 0.35s ease;
 }
 
 .shop {
@@ -81,10 +81,10 @@ body {
 .Game:hover,
 .shop:hover {
   background-image: radial-gradient(
-    color-mix(in srgb, white 4%, transparent) 1px,
+    rgba(248, 248, 248, 0.05) 1px,
     transparent 1px
   );
-  background-size: 9px 9px;
+  background-size: 8px 8px;
   border-radius: 20px;
   border: 1px solid silver;
   transform: translateY(-2px);
@@ -94,7 +94,7 @@ body {
 .projects:focus,
 .Game:focus,
 .shop:focus {
-  background-size: 9px 9px;
+  background-size: 11px 11px;
   color: black;
   font-weight: 700;
   border: 1px solid white;
@@ -102,11 +102,11 @@ body {
   padding: 0 26px;
   background-color: beige;
   background-image: radial-gradient(
-    color-mix(in srgb, black 5%, transparent) 1px,
+    rgba(14, 14, 14, 0.06) 1px,
     transparent 1px
   );
   box-shadow: 0 0 16px rgba(211, 211, 211, 0.35);
-  transition: all 0.46s cubic-bezier(0.19, 1, 0.22, 1);
+  transition: all 0.4s ease;
 }
 
 .active {
@@ -138,8 +138,8 @@ body {
   border: 1px solid rgba(128, 128, 128, 0.55);
   padding: 12px 30px;
   transition:
-    border-color 0.38s ease,
-    transform 0.4s cubic-bezier(0.24, 0.85, 0.34, 1);
+    border-color 0.35s ease,
+    transform 0.35s ease;
 }
 
 .table:hover {
@@ -197,10 +197,10 @@ body {
   border: 1px solid rgba(128, 128, 128, 0.55);
   cursor: pointer;
   transition:
-    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1),
-    border-color 0.5s ease,
-    background-color 0.5s ease,
-    box-shadow 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    transform 0.45s ease,
+    border-color 0.35s ease,
+    background-color 0.35s ease,
+    box-shadow 0.45s ease;
 }
 
 .q-card:hover {
@@ -216,14 +216,14 @@ body {
   font-size: 27px;
   color: white;
   margin-bottom: 14px;
-  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+  transition: transform 0.35s ease;
 }
 
 .q-card p {
   font-size: 16px;
   color: darkgray;
   line-height: 1.6;
-  transition: color 0.45s ease;
+  transition: color 0.35s ease;
 }
 
 .q-card:hover p {

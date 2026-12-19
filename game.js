@@ -15,6 +15,7 @@ let loop;
 let fragments = parseInt(localStorage.getItem("Fragments")) || 0;
 let combo = 0;
 let lastTime = 0;
+let audioCtx = null;
 
 window.addEventListener("DOMContentLoaded", function () {
   if (button) {
@@ -52,16 +53,21 @@ if (projects) {
 }
 
 function playSound(gold) {
-  let ctx = new (window.AudioContext || window.webkitAudioContext)();
-  let osc = ctx.createOscillator();
-  let gain = ctx.createGain();
+  if (!audioCtx) {
+    audioCtx = new AudioContext();
+  }
+  let osc = audioCtx.createOscillator();
+  let gain = audioCtx.createGain();
   osc.type = gold ? "triangle" : "sine";
-  osc.frequency.setValueAtTime(gold ? 880 : 520, ctx.currentTime);
-  gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.15);
+  osc.frequency.value = gold ? 850 : 500;
+  gain.gain.value = 0.1;
+
   osc.connect(gain);
-  gain.connect(ctx.destination);
+  gain.connect(audioCtx.destination);
   osc.start();
-  osc.stop(ctx.currentTime + 0.15);
+  setTimeout(function () {
+    osc.stop();
+  }, 120);
 }
 
 function showScore() {
@@ -83,10 +89,10 @@ if (launch) {
   launch.addEventListener("click", function () {
     gm.style.opacity = "0";
     gm.style.display = "block";
-    gm.style.transition = "opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1)";
+    gm.style.transition = "opacity 0.4s ease";
     setTimeout(function () {
       gm.style.opacity = "1";
-    }, 15);
+    }, 20);
 
     combo = 0;
     loop = setInterval(addGhost, 900);
@@ -102,7 +108,7 @@ if (exitBtn) {
       area.innerHTML = "";
       combo = 0;
       showScore();
-    }, 420);
+    }, 400);
   });
 }
 
@@ -125,8 +131,7 @@ function addGhost() {
 
   ghost.style.opacity = "0";
   ghost.style.transform = "scale(0.6) translateY(12px)";
-  ghost.style.transition =
-    "opacity 0.4s cubic-bezier(0.19, 1, 0.22, 1), transform 0.4s cubic-bezier(0.25, 0.9, 0.35, 1)";
+  ghost.style.transition = "opacity 0.35s ease, transform 0.35s ease-out";
 
   area.appendChild(ghost);
 
@@ -173,7 +178,7 @@ function addGhost() {
         if (area.contains(ghost)) {
           ghost.remove();
         }
-      }, 380);
+      }, 350);
     }
   }, time);
 }

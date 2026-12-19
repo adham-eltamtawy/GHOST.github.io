@@ -9,10 +9,10 @@
 body {
   background-color: black;
   background-image: radial-gradient(
-    color-mix(in srgb, white 5%, transparent) 1px,
+    rgba(240, 240, 240, 0.06) 1px,
     transparent 1px
   );
-  background-size: 20px 20px;
+  background-size: 21px 21px;
   min-height: 100vh;
 }
 .title {
@@ -27,8 +27,8 @@ body {
   margin-bottom: 30px;
   color: whitesmoke;
   transition:
-    text-shadow 0.42s cubic-bezier(0.25, 0.8, 0.25, 1),
-    transform 0.36s cubic-bezier(0.34, 1.56, 0.64, 1);
+    text-shadow 0.35s ease,
+    transform 0.35s ease;
 }
 
 .title:hover {
@@ -49,9 +49,9 @@ body {
   opacity: 0;
   transform: translateY(-120px);
   transition:
-    transform 0.72s cubic-bezier(0.16, 1, 0.3, 1),
-    opacity 0.58s ease-out,
-    background-color 0.35s ease;
+    transform 0.6s ease-out,
+    opacity 0.55s ease-out,
+    background-color 0.3s ease;
 }
 
 .home,
@@ -68,7 +68,7 @@ body {
   font-size: 14px;
   font-weight: 500;
   cursor: pointer;
-  transition: all 0.4s cubic-bezier(0.2, 0.9, 0.3, 1);
+  transition: all 0.35s ease;
 }
 
 .shop {
@@ -81,10 +81,10 @@ body {
 .Game:hover,
 .shop:hover {
   background-image: radial-gradient(
-    color-mix(in srgb, white 4%, transparent) 1px,
+    rgba(250, 250, 250, 0.05) 1px,
     transparent 1px
   );
-  background-size: 9px 9px;
+  background-size: 8px 8px;
   border-radius: 20px;
   border: 1px solid silver;
   transform: translateY(-2px);
@@ -94,7 +94,7 @@ body {
 .projects:focus,
 .Game:focus,
 .shop:focus {
-  background-size: 9px 9px;
+  background-size: 11px 11px;
   color: black;
   font-weight: 700;
   border: 1px solid white;
@@ -102,11 +102,11 @@ body {
   padding: 0 26px;
   background-color: beige;
   background-image: radial-gradient(
-    color-mix(in srgb, black 5%, transparent) 1px,
+    rgba(12, 12, 12, 0.06) 1px,
     transparent 1px
   );
   box-shadow: 0 0 16px rgba(211, 211, 211, 0.35);
-  transition: all 0.46s cubic-bezier(0.19, 1, 0.22, 1);
+  transition: all 0.4s ease;
 }
 
 .active {
@@ -129,7 +129,7 @@ body {
   opacity: 0.85;
   padding: 10px 10px 10px 30px;
   margin: 0px 0px 20px 30px;
-  transition: opacity 0.44s ease;
+  transition: opacity 0.35s ease;
 }
 
 .header:hover {
@@ -152,10 +152,10 @@ body {
   border-radius: 28px 28px 0 0;
   background-color: rgba(12, 12, 12, 0.9);
   background-image: radial-gradient(
-    color-mix(in srgb, white 5%, transparent) 1px,
+    rgba(245, 245, 245, 0.05) 1px,
     transparent 1px
   );
-  background-size: 10px 10px;
+  background-size: 12px 12px;
 }
 
 .explain {
@@ -170,11 +170,11 @@ body {
   border-right: 1px solid rgba(128, 128, 128, 0.45);
   background-color: rgba(12, 12, 12, 0.9);
   background-image: radial-gradient(
-    color-mix(in srgb, white 5%, transparent) 1px,
+    rgba(245, 245, 245, 0.05) 1px,
     transparent 1px
   );
-  background-size: 10px 10px;
-  transition: color 0.38s ease;
+  background-size: 12px 12px;
+  transition: color 0.35s ease;
 }
 
 .explain:hover {
@@ -196,10 +196,10 @@ body {
   border-radius: 0 0 28px 28px;
   background-color: rgba(12, 12, 12, 0.9);
   background-image: radial-gradient(
-    color-mix(in srgb, white 5%, transparent) 1px,
+    rgba(245, 245, 245, 0.05) 1px,
     transparent 1px
   );
-  background-size: 10px 10px;
+  background-size: 12px 12px;
 }
 
 .total p {
@@ -229,7 +229,7 @@ body {
   border-radius: 24px;
   background-color: #f5f5dc;
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.85);
-  transition: all 0.45s cubic-bezier(0.18, 0.89, 0.32, 1.28);
+  transition: all 0.38s ease;
   position: relative;
   z-index: 2;
 }
@@ -307,7 +307,7 @@ body {
   border: 1px solid gray;
   border-radius: 16px;
   background-color: black;
-  transition: all 0.38s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  transition: all 0.35s ease;
 }
 
 .exit-btn:hover {
@@ -327,10 +327,10 @@ body {
   border-radius: 0;
   background-color: black;
   background-image: radial-gradient(
-    color-mix(in srgb, white 6%, transparent) 1px,
+    rgba(235, 235, 235, 0.07) 1px,
     transparent 1px
   );
-  background-size: 14px 14px;
+  background-size: 15px 15px;
   overflow: hidden;
 }
 
@@ -342,9 +342,9 @@ body {
   -webkit-user-select: none;
   user-select: none;
   filter: drop-shadow(0 0 12px silver);
-  animation: floatGhost 0.9s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate;
+  animation: floatGhost 0.95s ease-in-out infinite alternate;
   transition:
-    transform 0.22s cubic-bezier(0.3, 1.4, 0.5, 1),
+    transform 0.25s ease,
     filter 0.25s ease;
 }
 
