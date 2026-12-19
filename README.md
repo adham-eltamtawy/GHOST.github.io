@@ -7,26 +7,23 @@
 * **Live Demo:** https://adham-eltamtawy.github.io/GHOST.github.io/
 * **Source Code:** https://github.com/adham-eltamtawy/GHOST.github.io
 
-## 📸 Screenshots
 
-The sign in page after adding reviewing button
-<img width="1340" height="614" alt="Screenshot 2026-12-14 152811" src="https://github.com/user-attachments/assets/f9eb9848-0b64-4c84-a118-2082614d3377" />
+##  Screenshots
 
+### Sign-In Page (with One-Click Reviewer Access)
+<img width="1340" height="614" alt="Sign In Page" src="https://github.com/user-attachments/assets/f9eb9848-0b64-4c84-a118-2082614d3377" />
 
-| Feature View 1 | Feature View 2 |
+### Dashboard, Projects Wizard & Web Terminal
+| Dashboard | Projects & Terminal |
 | :---: | :---: |
-| <img width="1352" height="621" alt="Screenshot 2026-12-19 075726" src="https://github.com/user-attachments/assets/c6da87e2-e943-4460-a5ae-5c79b8cee802" />
-| <img width="400" alt="Screenshot 3" src="https://github.com/user-attachments/assets/ff268bc7-9fa4-4c24-8943-c1bdbf4b47a5" /> |
-| <img width="400" alt="Screenshot 4" src="https://github.com/user-attachments/assets/8b5601d7-bad4-48d1-b8bb-5020c8709b1f" /> |
-<img width="400" alt="Screenshot 5" src="https://github.com/user-attachments/assets/71ac6507-8b1d-41ae-b5bc-befae3c922e8" /> |
+| <img width="650" alt="Dashboard" src="https://github.com/user-attachments/assets/c6da87e2-e943-4460-a5ae-5c79b8cee802" /> | <img width="650" alt="Projects and Terminal" src="https://github.com/user-attachments/assets/05600d51-e5b3-4213-8462-cfea8fa2ce46" /> |
+| <img width="650" alt="Project Wizard" src="https://github.com/user-attachments/assets/38dff521-80be-4b89-ba6c-25632ec2ee49" /> | <img width="650" alt="Shop and Terminal" src="https://github.com/user-attachments/assets/71ac6507-8b1d-41ae-b5bc-befae3c922e8" /> |
 
-<img width="1365" height="629" alt="Screenshot 2026-12-19 075801" src="https://github.com/user-attachments/assets/05600d51-e5b3-4213-8462-cfea8fa2ce46" />
+### Mini-Game & Virtual Shop
+| Fragment Collector Game | Virtual Shop |
+| :---: | :---: |
+| <img width="650" alt="Mini Game" src="https://github.com/user-attachments/assets/70253060-e08f-4cea-a233-2b6b0a5f8a16" /> | <img width="650" alt="Virtual Shop" src="https://github.com/user-attachments/assets/8b5601d7-bad4-48d1-b8bb-5020c8709b1f" /> |
 
-| <img width="400" alt="Screenshot 6" src="https://github.com/user-attachments/assets/413f7804-1414-4289-8f54-c7bc9875b92c" /> |
-
-<img width="1342" height="621" alt="image" src="https://github.com/user-attachments/assets/38dff521-80be-4b89-ba6c-25632ec2ee49"/> 
-
-<img width="1339" height="623" alt="Screenshot 2026-12-19 080047" src="https://github.com/user-attachments/assets/70253060-e08f-4cea-a233-2b6b0a5f8a16" />
 
 ## Key Features
 * **Web Terminal:** Run commands and navigate to any page on the website through an interactive terminal.
