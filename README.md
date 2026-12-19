@@ -1,7 +1,7 @@
 
 # GHOST
 
-> A practice website with new features like a web terminal` and a `mini-game`with `sound effect!` to collect fragments.
+> A practice website with new features like a web terminal and a `mini-game`with `sound effect!` to collect fragments.
 
 ## Project Links
 * **Live Demo:** https://adham-eltamtawy.github.io/GHOST.github.io/
@@ -30,10 +30,10 @@
 
 ## Key Features
 * **Web Terminal:** Run commands and navigate to any page on the website through an interactive terminal.
-* **Fragment Collector Game:** Play a mini-game to earn and collect fragments quickly instead of waiting for hours (1 caught ghost = 1 fragment).
+* **Fragment Collector Game:** Play a mini-game to earn and collect fragments quickly instead of waiting for hours (1 caught ghost = 1 fragment) (1 golden = 5 fragment).
 * **Virtual Shop:** Redeem rewards in the shop using your collected fragments and manage your projects.
-* **Custom Authentication:** Sign In and Sign Up system with `@gmail.com` validation and `localStorage` to save your progress.
-* **Mini game with sound effect:** to colllect fragments do you want a secret there are a hack tool in the terminal to collect 500 fragments called`hack`.
+* **Custom Authentication:** Sign In and Sign Up system with `@gmail.com` validation and `localStorage` or be the reviewer button.
+* **Mini game with sound effect:** to colllect fragments do you want a secret there are a hack tool in the terminal to collect 500 fragments called `hack`.
 ## Built With
 * **HTML5** – Pages (`index`, `GHOST`, `terminal`, `game`, `shop`, `projects`)
 * **CSS3** – Dark design inspired by Phantom, plus a light theme toggle via the terminal
