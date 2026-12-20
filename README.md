@@ -6,7 +6,8 @@
 * **Live Demo:** https://adham-eltamtawy.github.io/GHOST.github.io/
 * **Source Code:** https://github.com/adham-eltamtawy/GHOST.github.io
 
-## 📸 Screenshots
+
+## Screenshots
 
 The sign in page after adding reviewing button
 <img width="1340" height="614" alt="Screenshot 2026-12-14 152811" src="https://github.com/user-attachments/assets/f9eb9848-0b64-4c84-a118-2082614d3377" />
@@ -33,8 +34,8 @@ The sign in page after adding reviewing button
 * I used AI for about **15% to 25%** of the project, mainly to debug JavaScript issues—especially in `projects.js`, which took me around 6 hours to finish since I started learning JavaScript about a month ago and this is my first JS website.
 * AI suggested using `radial-gradient` and `animation-timeline: view()` for styling across my CSS files.
 * I used AI for assistance with the terminal layout and design.
-* Whenever AI helped me with JavaScript functions (such as nested `setTimeout()` calls and shop functions), I used it to understand and fix my mistakes rather than copy-pasting blindly.
-* The project took around **35 hours** in total because I typed most of the code myself while learning and debugging.
+* Whenever AI helped me with JavaScript functions (such as nested `setTimeout()` calls and shop functions), I used it to understand and fix my mistakes rather than copy-pasting blindly But I copied the `AudioContext` to add the sound effects.
+* The project took around **34 hours** in total because I typed most of the code myself while learning and debugging.
 
 ## How to Run Locally
 1. Click the green **Code** button at the top of this page and select **Download ZIP**.
@@ -42,7 +43,7 @@ The sign in page after adding reviewing button
 
 ## Login (For Reviewers)
 - Click the **"Reviewers"** button on the sign-in page for instant one-click access.
-- It will autorefill the input text by reviewer@gmail.com when you open the index.html page
+- It will autorefill the input text by reviewer@gmail.com when you open the index.html page (sign in page) 
 - Or sign in using **any `@gmail.com` address** (e.g., `reviewer@gmail.com`)—no password is required.
 
 ## Author
@@ -50,3 +51,5 @@ The sign in page after adding reviewing button
 
 ## Finally
 I really enjoyed building this website. It may not be perfect yet, but I am continuing to learn and improve. Thank you for reviewing my project!
+
+## TOTAL HOURS ARE 35H !!!!! HOPE TO BE ALL ACCEPTED 
