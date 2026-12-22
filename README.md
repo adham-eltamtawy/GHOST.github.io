@@ -9,8 +9,8 @@ Hello reviewers Thanks for reviewing my project . I hope my project make you int
 * **Live Demo:** https://adham-eltamtawy.github.io/GHOST.github.io/
 * **Source Code:** https://github.com/adham-eltamtawy/GHOST.github.io
 * 
-## TOTAL HOURS: 35H
-Added 1.5 hours after the first ship for the reviewer button. Earlier, the layout wasn't aligned properly on full-screen (14") because I built most of it in a half-screen window.
+## TOTAL HOURS: 35.5H
+Added 2 hours after the first ship for the reviewer button and sound effects . Earlier, the layout wasn't aligned properly on my full-screen (14") because I built most of it in a half-screen window one for VScode and other for seeing the web on google that is a mistake I wont forget other time .
 
 ## Screenshots
 
