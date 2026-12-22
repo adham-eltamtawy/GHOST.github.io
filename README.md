@@ -39,8 +39,8 @@ The sign in page after adding reviewing button
 * I used AI for about **15% to 25%** of the project, mainly to debug JavaScript issues—especially in `projects.js`, which took me around 6 hours to finish since I started learning JavaScript about a month ago and this is my first JS website.
 * AI suggested using `radial-gradient` and `animation-timeline: view()` for styling across my CSS files.
 * I used AI for assistance with the terminal layout and design.
-* Whenever AI helped me with JavaScript functions (such as nested `setTimeout()` calls and shop functions), I used it to understand and fix my mistakes rather than copy-pasting blindly But I copied the `AudioContext` to add the sound effects.
-* The project took around **34 hours** in total because I typed most of the code myself while learning and debugging.
+* Whenever AI helped me with JavaScript functions (such as nested `setTimeout()` calls and shop functions), I used it to understand and fix my mistakes rather than copy-pasting blindly.
+* The project took around **35.5 hours** in total because I typed most of the code myself while learning and solving.
 
 ## How to Run Locally
 1. Click the green **Code** button at the top of this page and select **Download ZIP**.
