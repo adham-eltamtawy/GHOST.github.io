@@ -11,11 +11,17 @@ let gm = document.querySelector(".gm");
 let exitBtn = document.querySelector(".exit-btn");
 let score = document.getElementById("score");
 
+let popSound = new Audio("pop-sound.mp3");
+
 let loop;
 let fragments = parseInt(localStorage.getItem("Fragments")) || 0;
 let combo = 0;
 let lastTime = 0;
-let audioCtx = null;
+
+function playSound() {
+  popSound.currentTime = 0;
+  popSound.play();
+}
 
 window.addEventListener("DOMContentLoaded", function () {
   if (button) {
@@ -50,24 +56,6 @@ if (projects) {
   projects.addEventListener("click", function () {
     window.location.href = "projects.html";
   });
-}
-
-function playSound(gold) {
-  if (!audioCtx) {
-    audioCtx = new AudioContext();
-  }
-  let osc = audioCtx.createOscillator();
-  let gain = audioCtx.createGain();
-  osc.type = gold ? "triangle" : "sine";
-  osc.frequency.value = gold ? 850 : 500;
-  gain.gain.value = 0.1;
-
-  osc.connect(gain);
-  gain.connect(audioCtx.destination);
-  osc.start();
-  setTimeout(function () {
-    osc.stop();
-  }, 120);
 }
 
 function showScore() {
@@ -116,16 +104,26 @@ function addGhost() {
   let ghost = document.createElement("div");
   let gold = Math.random() < 0.2;
   ghost.classList.add("ghost");
-  ghost.textContent = gold ? "👑" : "👻";
 
   if (gold) {
+    ghost.textContent = "👑";
     ghost.style.filter = "drop-shadow(0 0 18px gold)";
+  } else {
+    ghost.textContent = "👻";
   }
 
   let w = area.clientWidth - 65;
   let h = area.clientHeight - 65;
-  let X = Math.random() * (w > 20 ? w : 20);
-  let Y = Math.random() * (h > 60 ? h : 60);
+
+  if (w < 20) {
+    w = 20;
+  }
+  if (h < 60) {
+    h = 60;
+  }
+
+  let X = Math.random() * w;
+  let Y = Math.random() * h;
   ghost.style.left = X + "px";
   ghost.style.top = Y + "px";
 
@@ -143,7 +141,9 @@ function addGhost() {
   let hit = false;
 
   ghost.addEventListener("click", function () {
-    if (hit) return;
+    if (hit) {
+      return;
+    }
     hit = true;
 
     let now = Date.now();
@@ -154,10 +154,17 @@ function addGhost() {
     }
     lastTime = now;
 
-    let add = (gold ? 5 : 1) * (combo >= 3 ? 2 : 1);
+    let add = 1;
+    if (gold) {
+      add = 5;
+    }
+    if (combo >= 3) {
+      add = add * 2;
+    }
+
     fragments = fragments + add;
     localStorage.setItem("Fragments", fragments);
-    playSound(gold);
+    playSound();
     showScore();
 
     ghost.style.transform = "scale(1.4) translateY(-15px)";
@@ -169,7 +176,11 @@ function addGhost() {
     }, 300);
   });
 
-  let time = gold ? 1400 : 2100;
+  let time = 2100;
+  if (gold) {
+    time = 1400;
+  }
+
   setTimeout(function () {
     if (!hit && area.contains(ghost)) {
       ghost.style.opacity = "0";
