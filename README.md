@@ -49,7 +49,7 @@ or sign in using any `@gmail.com` address (e.g., `reviewer@gmail.com`)—no pass
 # AI USAGE
 I am so sorry for my lying when I said I used it for about 25% that is a lie and I apologize ,
 May be I used it for 40 % or more If you are going to rejest many hours that is your right
-As that is my first project and mu=y first js web I used AI to much to reconize the fuction and code and to maje the soft scrolling in shop or for the terminal logic and for writing colors to have a good layout with the rest web also of course the logo is ai created as i am not a painter 
+As that is my first project and mu=y first js web I used AI to much to reconize the fuction and code and to maje the soft scrolling in shop or for the terminal logic and for writing colors to have a good layout with the rest web 
 some `Advanced functions` AI Told me about it I learnt new layouts and functions and how to make the project cool but I copied and pasted too much but every single line in code I understand it but as you know when AI types a big code you cannot stop pasting it so I  promise that I will decrease my ai usage as the event goal is to develop our minds learn new skills 
 # Finally
 I really enjoyed building this website. It may not be perfect yet , but I am continuing to learn and improve. Thank you for reviewing my project!
