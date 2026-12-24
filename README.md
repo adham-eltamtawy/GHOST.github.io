@@ -46,10 +46,15 @@ click the Reviewers button on the sign-in page for instant one-click access.
 It will autorefill the input text by reviewer@gmail.com when you open the index.html page (sign in page) 
 or sign in using any `@gmail.com` address (e.g., `reviewer@gmail.com`)—no password is required.
 
-# AI USAGE
-I am so sorry for my lying when I said I used it for about 25% that is a lie and I apologize ,
-May be I used it for 40 %  If you are going to rejest many hours that is your right
-As that is my first project and my first js web I used AI to much to reconize the function and code and to make the soft scrolling in shop or for the terminal logic and for writing colors to have a good layout with the rest web 
-some `Advanced functions and layouts` AI Told me about it I learnt new layouts and functions and how to make the project cool but I copied and pasted too much but every single line in code I understand it but as you know when AI types a big code you cannot stop pasting it so I  promise that I will decrease my ai usage as the event goal is to develop our minds learn new skills 
+## AI USAGE
+
+i want to be completely honest about my AI usage.
+My actual AI usage was higher than the 25% I initially reported. I apologize for giving an inaccurate estimate .
+I estimate that AI assisted me with approximately 40% in the development, although this is an estimate rather than an exact measurement.
+I used AI to help with JavaScript logic, debugging, some advanced functions, CSS layouts, animations, and the soft and smooth scrolling effect in the shop.
+i also copied and adapted some AI-generated code instead of writing everything from scratch. I understand that this is something I need to improve.
+I still spent time understanding, testnig and modifying the code, and I learned new JavaScript concepts and ways to structure interfaces through this project.
+I understand if this affects the number of hours acepted i prefer to provide an honest estimate rather than an inaccurate one.
+Thank you for giving me theopportunity to correct my submission.
 # Finally
 I  enjoyed building this website. It may not be perfect yet , but I am continuing to learn and improve. Thank you for reviewing my project!
